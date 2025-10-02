@@ -6,7 +6,7 @@
    
 ![d](https://i.postimg.cc/9QpQvm9P/image.png)   
    
-Нажмите на путь и введите "cmd":   
+Нажмите на путь, введите "cmd" и нажмите Enter:   
    
 ![d](https://i.postimg.cc/WpgjBpL1/image.png)   
     
